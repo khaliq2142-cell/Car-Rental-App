@@ -1,0 +1,7 @@
+__pycache__/
+*.db
+*.sqlite
+build/
+dist/
+*.spec
+uploads/
